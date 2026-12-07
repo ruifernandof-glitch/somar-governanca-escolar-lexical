@@ -1,0 +1,47 @@
+"teste","variante","classe_ref","jaccard","ARI"
+"semente","11",1,0.96,0.93
+"semente","11",2,0.96,0.93
+"semente","22",1,0.96,0.91
+"semente","22",2,0.96,0.91
+"semente","33",1,0.95,0.9
+"semente","33",2,0.95,0.9
+"semente","44",1,0.95,0.89
+"semente","44",2,0.95,0.89
+"semente","55",1,0.99,0.98
+"semente","55",2,0.99,0.98
+"sem uma entrevista","sem E01",1,0.93,0.87
+"sem uma entrevista","sem E01",2,0.94,0.87
+"sem uma entrevista","sem E02",1,0.93,0.86
+"sem uma entrevista","sem E02",2,0.93,0.86
+"sem uma entrevista","sem E03",1,0.94,0.89
+"sem uma entrevista","sem E03",2,0.95,0.89
+"sem uma entrevista","sem E04",1,0.96,0.91
+"sem uma entrevista","sem E04",2,0.96,0.91
+"sem uma entrevista","sem E05",1,0.79,0.65
+"sem uma entrevista","sem E05",2,0.85,0.65
+"sem uma entrevista","sem E06",1,0.76,0.61
+"sem uma entrevista","sem E06",2,0.83,0.61
+"sem uma entrevista","sem E07",1,0.93,0.87
+"sem uma entrevista","sem E07",2,0.94,0.87
+"sem uma entrevista","sem E08",1,0.82,0.67
+"sem uma entrevista","sem E08",2,0.84,0.67
+"sem uma entrevista","sem E09",1,0.86,0.7
+"sem uma entrevista","sem E09",2,0.84,0.7
+"sem uma entrevista","sem E10",1,0.92,0.83
+"sem uma entrevista","sem E10",2,0.91,0.83
+"sem uma entrevista","sem E11",1,0.81,0.58
+"sem uma entrevista","sem E11",2,0.76,0.58
+"sem uma entrevista","sem E12",1,0.94,0.88
+"sem uma entrevista","sem E12",2,0.94,0.88
+"sem uma entrevista","sem E13",1,0.95,0.89
+"sem uma entrevista","sem E13",2,0.95,0.89
+"sem uma entrevista","sem E14",1,0.84,0.69
+"sem uma entrevista","sem E14",2,0.85,0.69
+"sem uma entrevista","sem E15",1,0.69,0.44
+"sem uma entrevista","sem E15",2,0.73,0.44
+"segmentação/lematização","st30",1,0.58,NA
+"segmentação/lematização","st30",2,0.54,NA
+"segmentação/lematização","st50",1,0.67,NA
+"segmentação/lematização","st50",2,0.58,NA
+"segmentação/lematização","sem_lema",1,0.45,NA
+"segmentação/lematização","sem_lema",2,0.29,NA

@@ -1,0 +1,14 @@
+"trechos_trajetoria","k","ARI_medio","ARI_min","menor_classe_pct_min","menor_classe_pct_max"
+"incluídos",2,0.93,0.92,47.1,48.2
+"incluídos",3,0.91,0.9,23.1,24.9
+"incluídos",4,0.84,0.75,4.4,11.3
+"incluídos",5,0.8,0.7,1.2,4
+"incluídos",6,0.75,0.65,1.2,2.8
+"incluídos",7,0.65,0.53,1.2,2.8
+"excluídos",2,0.93,0.89,48.8,50
+"excluídos",3,0.82,0.63,5.1,12
+"excluídos",4,0.76,0.65,3.8,7.6
+"excluídos",5,0.72,0.59,3.8,6.2
+"excluídos",6,0.65,0.53,3,4.6
+"excluídos",7,0.64,0.55,3,4.6
+"excluídos",8,0.62,0.45,3,4.6
