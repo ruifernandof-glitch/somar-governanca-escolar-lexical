@@ -1,0 +1,7 @@
+# dados de acesso restrito: nunca versionar
+dados/*
+!dados/LEIA-ME.md
+!dados/CHECKSUMS_dados.sha256
+execucao/
+*.Rhistory
+.DS_Store
