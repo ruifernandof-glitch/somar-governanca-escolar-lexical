@@ -30,9 +30,11 @@ registros de revisão, os segmentos típicos de cada classe e a matriz de evidê
 ## Acesso aos dados
 
 O corpus não identificado (`corpus_iramuteq_somar.txt`, 15 entrevistas, 80.631 palavras) e os
-arquivos com trechos estão depositados no Zenodo **com acesso restrito**:
-DOI [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX).
-O acesso é concedido mediante solicitação justificada, para fins de verificação científica.
+arquivos com trechos **não são publicados**. Eles ficam com os autores e estão descritos, com as
+somas SHA-256, em um registro do Zenodo: DOI
+[10.5281/zenodo.24950573](https://doi.org/10.5281/zenodo.24950573).
+O acesso é concedido mediante solicitação justificada aos autores, para fins de verificação
+científica, nos limites autorizados pelo Comitê de Ética em Pesquisa.
 
 Motivo da restrição: os nomes foram substituídos por códigos, mas o piloto envolve três escolas
 identificadas publicamente. Por isso, a combinação de cargo, escola e episódio pode permitir o
@@ -77,4 +79,4 @@ Use os metadados de `CITATION.cff` ou o DOI da versão arquivada no Zenodo.
 ## Licença
 
 Código sob licença MIT (`LICENSE`). Documentação e resultados agregados sob CC BY 4.0.
-O conjunto de dados de acesso restrito tem condições próprias, descritas no registro do Zenodo.
+O acesso ao conjunto de dados segue as condições descritas no registro do Zenodo.
