@@ -1,7 +1,8 @@
-# Dados (acesso restrito)
+# Dados (acesso mediante solicitação)
 
-Esta pasta fica vazia no repositório. Os arquivos estão no Zenodo, com acesso restrito:
-DOI [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX).
+Esta pasta fica vazia no repositório. Os arquivos não são publicados: ficam com os autores e estão
+descritos no registro do Zenodo DOI
+[10.5281/zenodo.24950573](https://doi.org/10.5281/zenodo.24950573), que explica como solicitar acesso.
 
 Depois de obter o acesso, copie para esta pasta:
 
