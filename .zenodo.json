@@ -1,0 +1,13 @@
+{
+  "title": "Governança escolar no Projeto Somar: código e resultados da análise lexical das entrevistas",
+  "upload_type": "software",
+  "description": "<p>Código em R, parâmetros e resultados agregados da análise lexical (classificação hierárquica descendente pelo método de Reinert, análise de correspondência, especificidades, similitude e testes de estabilidade) de 15 entrevistas não identificadas sobre governança escolar no Projeto Somar (SEE/MG). Material de apoio à dissertação de mestrado <em>Governança escolar no Projeto Somar: uma análise a partir do modelo GovEduc</em> (Silvia Elaine Massoli; orientação de Rui Fernando Correia Ferreira; PPGA/Centro Universitário Unihorizontes, 2026).</p><p>O corpus e os arquivos com trechos das entrevistas estão em depósito separado, com acesso restrito.</p>",
+  "creators": [
+    {"name": "Massoli, Silvia Elaine", "affiliation": "Centro Universitário Unihorizontes"},
+    {"name": "Ferreira, Rui Fernando Correia", "affiliation": "Centro Universitário Unihorizontes"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "por",
+  "keywords": ["governança escolar", "gestão compartilhada", "Projeto Somar", "GovEduc", "análise lexical", "método de Reinert", "IRaMuTeQ"]
+}
