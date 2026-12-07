@@ -1,0 +1,4 @@
+"classe","n_st","pct","formas_principais","variaveis","entrevistas"
+1,835,48,"aula, menino, professor, sala, aluno, prova, pedir, coordenação, igual, semana, cima, lembrar, interclasse, conversar, esperar","perf_professor (608.7); esc_b (472.44); vinc_osc (162.11); sit_ex (294.47); traj_nao (31.5)","E15, E9, E14, E8, E10, E11, E13, E12"
+2,414,23.8,"escolar, administrativo, diretor, osc, caixa_escolar, funcionário, financeiro, fluxo, secretaria, diretriz, plano_de_trabalho, termo, comissão, prestação_de_contas, secretário","perf_see (120.69); perf_direcao (129.96); esc_na (26.99); esc_a (28); vinc_estado (251.93); sit_atual (78.63); traj_nao (41.99)","E1, E2, E5, E7"
+3,489,28.1,"estudante, educação, técnico, trazer, resultado, público, curso, área, instituição, buscar, aprender, trabalhar, somar, ideb, trajetória","perf_osc (133.42); perf_coordenacao (134.02); esc_na (100.79); esc_a (52.53); sit_atual (113.76); traj_sim (153.13)","E6, E3, E4"
