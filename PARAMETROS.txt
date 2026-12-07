@@ -1,0 +1,45 @@
+PARÂMETROS EXATOS DOS RESULTADOS (versão 4, 05/11/2026)
+=========================================================
+
+CORPUS
+  dados/corpus_iramuteq_somar.txt     15 entrevistas · 80.631 palavras · 1.898 ST (ALVO=40)
+  sha256: ver CHECKSUMS.sha256 (o arquivo é regenerado byte a byte pela cadeia confidencial)
+  dados/dicionario_lemas.csv          6.041 formas -> lema (simplemma 2.0.0 + correções FIX)
+  dados/palavras_excluidas.txt        lista de palavras gramaticais e marcas de oralidade
+
+SEGMENTAÇÃO (01_preparar_segmentos.R)
+  ALVO=40 palavras por ST; máximo 60 (1,5 x ALVO); corte em . ! ? ; ; frase longa cortada na vírgula
+  mais próxima do alvo; sobra < ALVO/3 junta-se ao ST anterior.
+  SEM_LEMATIZACAO=0 (padrão)
+
+CHD (02_analise_reinert.R) — análise principal = pasta resultados/
+  SEED=2026 · SEM_TRAJETORIA=1 (exclui os 217 ST marcados -*traj_sim) · K_CLASSES=2
+  frequência mínima do lema na matriz: 3 · ST classificável: >= 3 formas ativas
+  corte inicial: entre 10% e 90% dos ST ordenados no 1º fator · realocação até convergir
+  K_MAX=10 · MIN_CLASSE=20 ST
+  associação forma/variável x classe: qui-quadrado 2x2 >= 3,84 (gl = 1, p < 0,05)
+  AFC: 25 formas mais associadas a cada classe; com K=2 linhas = entrevistas (perfil e escola suplementares)
+  similitude: 60 lemas mais frequentes, índice de Jaccard, árvore máxima (igraph::mst)
+
+SENSIBILIDADE (pastas sensibilidade_*)
+  sensibilidade_com_trajetoria     SEM_TRAJETORIA=0
+  sensibilidade_k3                 K_CLASSES=3
+  sensibilidade_k4                 K_CLASSES=4
+  sensibilidade_k3_com_trajetoria  SEM_TRAJETORIA=0 K_CLASSES=3
+
+ESTABILIDADE (03_estabilidade.R) — pasta estabilidade/
+  K_REF=2 · sementes 11, 22, 33, 44, 55 (com e sem trajetória; SO_PARTICOES=1)
+  retirada de uma entrevista por vez: EXCLUIR_ENT=1..15
+  segmentação: ALVO=30 e ALVO=50 · lematização: SEM_LEMATIZACAO=1
+  comparação de vocabulário: Jaccard entre as 30 formas mais associadas a cada classe (30 x 30;
+  na variante sem lematização, as formas são lematizadas depois e duplicatas unidas)
+
+MATRIZ GOVEDUC (04_matriz_goveduc.R) — pasta matriz_goveduc/
+  expressões regulares por dimensão no próprio script; ST de trajetória excluídos
+
+AMBIENTE EM QUE OS RESULTADOS FORAM GERADOS
+  R 4.3.3 · Matrix 1.6.5 · FactoMineR 2.9 · igraph 1.6.0 · ggplot2 3.4.4 · ggrepel 0.9.5 · wordcloud 2.6
+  Python 3.13 · simplemma 2.0.0 (só para o dicionário) · pandoc 3.1.3 (só na cadeia confidencial)
+  Locale: LC_ALL=C.UTF-8
+  sessionInfo completo: ambiente/sessionInfo.txt
+  Versões diferentes do igraph podem mudar o desenho da árvore de similitude (não os números da CHD).
